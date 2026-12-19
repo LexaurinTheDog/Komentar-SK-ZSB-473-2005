@@ -516,7 +516,7 @@ Odsek 3 ukladá každému lekárovi alebo psychológovi, ktorý zistí chorobu, 
 
 > Odborne spôsobilou osobou je na účely tohto zákona osoba, ktorá dosiahla vzdelanie ustanovené pre danú činnosť a je držiteľom preukazu odbornej spôsobilosti (ďalej len „preukaz“).
 
-Ustanovenie otvára úpravu odbornej spôsobilosti a definuje odborne spôsobilú osobu dvoma kumulatívnymi znakmi: dosiahnutím vzdelania ustanoveného pre danú činnosť (§ 17 a § 18) a držbou preukazu odbornej spôsobilosti (§ 19 až § 20a). Zákon tu zavádza legislatívnu skratku „preukaz“. Samotné vzdelanie bez preukazu, ani preukaz bez predpísaného vzdelania, na odbornú spôsobilosť nestačia.
+Ustanovenie otvára úpravu odbornej spôsobilosti a definuje odborne spôsobilú osobu dvoma kumulatívnymi znakmi: dosiahnutím vzdelania ustanoveného pre danú činnosť (§ 17 a § 18) a držbou preukazu odbornej spôsobilosti (§ 19 až § 20a). Zákon tu zavádza legislatívnu skratku „preukaz“. Samotné vzdelanie bez preukazu, ani preukaz bez predpísaného vzdelania, na odbornú spôsobilosť nestačia. Vymedzenie platí pre bezpečnostnú službu; pre technickú službu zákon určuje odbornú spôsobilosť samostatne v § 70 ods. 5 bez požiadavky preukazu. Pri zamestnancoch vykonávajúcich fyzickú ochranu alebo pátranie zákon vzdelanie podľa § 17 nevyžaduje a postačuje im preukaz [§ 48 ods. 1 písm. f)].
 
 ### § 17 — Vzdelanie
 
