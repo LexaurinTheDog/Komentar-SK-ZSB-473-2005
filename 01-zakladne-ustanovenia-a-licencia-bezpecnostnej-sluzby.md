@@ -488,6 +488,12 @@ Odsek 2 odkazuje na preukazovanie dokladmi podľa § 13 ods. 3. Odseky 3 a 4 upr
 
 Príklad: Žiadateľ, ktorému bola pred rokom uložená pokuta za priestupok proti majetku, nie je spoľahlivý; licenciu môže získať najskôr po uplynutí dvoch rokov od uznania vinným.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Asan/12/2021](https://obcan.justice.sk/content/public/item/353e6678-cdf7-4bae-8167-ba4eb8b13152) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-12-2021.md)
+  > „Podľa § 40 ods. 2 zákona č. 71/1967 Zb. Zákon o správnom konaní (správny poriadok) (ďalej len „správny poriadok“) si správny orgán nemôže ako o predbežnej otázke urobiť úsudok o tom, či a kto spáchal trestný čin, priestupok alebo iný správny delikt, alebo o osobnom stave fyzickej osoby, alebo o existencii právnickej osoby, ak patrí o tom rozhodovať súdu. Analogicky, správny orgán nemôže posudzovať ani zákonnosť vznesenia obvinenia, a teda ani začatia trestného stíhania sťažovateľa.“
+  *Poznámka:* Právna veta súdu; vec sa týkala povinnosti odovzdať preukaz odbornej spôsobilosti pre stratu spoľahlivosti podľa § 14 ods. 1 písm. d) po vznesení obvinenia.
+
 ### § 15 — Zdravotná spôsobilosť
 
 **Znenie predpisu:**

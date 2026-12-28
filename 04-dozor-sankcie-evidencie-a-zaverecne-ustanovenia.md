@@ -364,6 +364,11 @@ Odsek 6 ukladá osobe, ktorej bol uložený zákaz činnosti, odovzdať preukaz 
 
 Príklad: Strážnik, ktorý sa pri kontrole vstupu do podniku predstavuje ako „polícia“, sa dopúšťa priestupku podľa odseku 1 písm. b), za ktorý mu hrozí pokuta od 165 eur do 3 319 eur a zákaz činnosti až na päť rokov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Asan/1/2016](https://obcan.justice.sk/content/public/item/25048c46-b3b0-4eb9-a53e-02af820cc410) — 12. 7. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Asan-1-2016.md)
+  > „Najvyšší súd sa však stotožňuje s tvrdením žalovaného, že konateľovi spoločnosti nepristojí na základe zmluvného ani žiadneho iného vzťahu oprávnenie zamedziť príslušníkom OO PZ v situáciách, ktoré predvída zákon, vstupu do objektu za účelom vykonania potrebných úkonov. Podľa uvedeného však mali postupovať samotní príslušníci OO PZ, ktorí do objektu prišli prešetriť okolnosti pracovného úrazu a prípadne vykonať v tejto súvislosti neodkladné úkony, k čomu ich zákon oprávňuje. Pokiaľ do chráneného objektu vstupovali príslušníci OO PZ na služobný účel, konanie pracovníkov súkromnej bezpečnostnej služby iba verbálne oznamujúcich stanovisko konateľa spoločnosti, ktorým konateľ vyjadril nesúhlas so vstupom príslušníkov OO PZ do chráneného objektu, táto skutočnosť bez ďalšieho nemohla zakladať na strane žalobcu zodpovednosť za spáchanie priestupku na úseku súkromnej bezpečnosti.“
+
 #### TRETIA HLAVA — EVIDENCIE VEDENÉ MINISTERSTVOM
 
 ### § 93
